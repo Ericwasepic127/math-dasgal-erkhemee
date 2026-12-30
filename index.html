@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8-р ангийн математик — I–IV бүлгийн хураангуй</title>
+<style>
+@page { size: A4; margin: 16mm 17mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #172033; background: #e9edf3; font: 11.2pt/1.48 "Noto Sans", "DejaVu Sans", Arial, sans-serif; }
+.page { width: 210mm; min-height: 297mm; margin: 12px auto; padding: 16mm 17mm; background: white; page-break-after: always; break-after: page; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+h1 { font-size: 27pt; line-height: 1.15; margin: 0 0 12mm; color: #163b68; }
+h2 { color: #174b78; font-size: 19pt; margin: 0 0 5mm; border-bottom: 2px solid #b7cce0; padding-bottom: 2mm; }
+h3 { color: #24577e; font-size: 13pt; margin: 5mm 0 2mm; }
+p { margin: 2mm 0; }
+ul, ol { margin: 2mm 0 3mm; padding-left: 7mm; }
+li { margin: 1mm 0; }
+.math { background: #f1f5fa; border-left: 3px solid #4c83b2; padding: 2.5mm 4mm; margin: 2.5mm 0; font-size: 12pt; font-weight: 600; }
+.note { background: #fff7df; border-left: 3px solid #d49a27; padding: 2.5mm 4mm; margin: 3mm 0; }
+.small { color: #58677a; font-size: 9pt; }
+.footer { position: absolute; bottom: 9mm; left: 17mm; right: 17mm; border-top: 1px solid #d8e0e8; padding-top: 2mm; color: #667487; font-size: 8.5pt; display:flex; justify-content:space-between; }
+.cover { display:flex; flex-direction:column; justify-content:center; min-height:245mm; }
+.cover .eyebrow { text-transform:uppercase; letter-spacing:2px; color:#55738f; font-size:10pt; font-weight:bold; }
+.cover h1 { font-size:34pt; margin:8mm 0; }
+.cover .subtitle { font-size:16pt; color:#47627c; max-width:145mm; }
+.chips { display:flex; gap:3mm; flex-wrap:wrap; margin-top:12mm; }
+.chip { border:1px solid #b8cadd; border-radius:5mm; padding:2mm 4mm; color:#24577e; font-size:9.5pt; }
+table { border-collapse:collapse; width:100%; margin:3mm 0; font-size:10pt; }
+th,td { border:1px solid #cbd5df; padding:2mm 2.5mm; text-align:left; vertical-align:top; }
+th { background:#eaf1f7; color:#234d70; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.card { background:#f6f8fb; border:1px solid #dce4ec; padding:3mm; border-radius:2mm; }
+@media screen { .page { box-shadow:0 3px 18px #9aa8b8; } }
+@media print { body { background:white; } .page { margin:0; box-shadow:none; } }
+</style>
+</head>
+<body>
+<section class="page">
+<div class="cover">
+<div class="eyebrow">Математикийн товч гарын авлага</div>
+<h1>8-р ангийн математик</h1>
+<div class="subtitle">I–IV бүлгийн хураангуй<br>Гол ойлголт · Томьёо · Жишээ</div>
+<div class="chips"><span class="chip">I. Тоо ба үйлдэл</span><span class="chip">II. Процент ба пропорц</span><span class="chip">III. Магадлал</span><span class="chip">IV. Алгебр</span></div>
+<div style="margin-top:20mm;max-width:145mm">
+<h3>Энэ номыг хэрхэн ашиглах вэ?</h3>
+<p>Эхлээд ойлголт, дүрмийг уншаад жишээг өөрөө бод. Дараа нь томьёог дэвтэртээ бичиж, тоонуудыг өөрчилж дахин бодоорой. Алдаа гарвал бодолтын алхам бүрээ шалга.</p>
+<p class="small">Сургалтын зориулалттай хураангуй. Сурах бичгийг орлохгүй; багшийн заавар болон өөрийн сурах бичигтэй тулган ашиглаарай.</p>
+</div>
+</div>
+<div class="footer"><span>Математик · VIII анги</span><span>1 / 6</span></div>
+</section>
+
+<section class="page">
+<h2>I бүлэг · Тоон олонлог ба үйлдэл</h2>
+<h3>1. Рационал тоо</h3>
+<p>Рационал тоо гэдэг нь хоёр бүхэл тооны харьцаагаар бичиж болох тоо. Хуваарь тэг байж болохгүй.</p>
+<div class="math">a/b, энд b ≠ 0</div>
+<p>Жишээ: 3/4 = 0.75; −2 = −2/1; 0.333… = 1/3.</p>
+<h3>2. Эерэг, сөрөг тоон дээрх үйлдэл</h3>
+<ul>
+<li><b>Нэмэх:</b> ижил тэмдэгтэй тоонуудын модулийг нэмээд тэмдгийг хэвээр үлдээнэ. Өөр тэмдэгтэй бол модулиудыг хасаад их модультай тооны тэмдгийг авна.</li>
+<li><b>Хасах:</b> хасах тоог эсрэг тоогоор нь сольж нэмнэ.</li>
+<li><b>Үржүүлэх, хуваах:</b> ижил тэмдэгтэй бол эерэг, өөр тэмдэгтэй бол сөрөг хариу гарна.</li>
+</ul>
+<div class="math">−7 + 3 = −4 &nbsp;&nbsp; | &nbsp;&nbsp; 5 − (−3) = 8</div>
+<table><tr><th>Үйлдэл</th><th>Жишээ</th><th>Хариу</th></tr>
+<tr><td>Эерэг × эерэг</td><td>4 × 2</td><td>8</td></tr>
+<tr><td>Эерэг × сөрөг</td><td>4 × (−2)</td><td>−8</td></tr>
+<tr><td>Сөрөг × сөрөг</td><td>(−4) × (−2)</td><td>8</td></tr></table>
+<h3>3. Үет аравтын бутархай</h3>
+<p>Аравтын бутархайн цифрүүд давтагддаг бол үет бутархай гэнэ. Давтагдах хэсгийг зураасаар тэмдэглэж болно.</p>
+<div class="math">0.333… = 0.3̅ = 1/3</div>
+<h3>4. Тоймлох</h3>
+<p>Тоймлох орны дараагийн цифр 0–4 бол хэвээр үлдээнэ; 5–9 бол нэгээр нэмнэ.</p>
+<div class="math">3.146 ≈ 3.15 (зууны орны нарийвчлалтай)</div>
+<div class="note"><b>Санах нь:</b> Тооны модуль |a| нь тухайн тооны тэгээсх зай бөгөөд үргэлж сөрөг биш.</div>
+<div class="footer"><span>I бүлэг · Тоон олонлог ба үйлдэл</span><span>2 / 6</span></div>
+</section>
+
+<section class="page">
+<h2>I бүлэг · Зэрэг, язгуур ба 10-ын зэрэг</h2>
+<h3>1. Натурал илтгэгчтэй зэрэг</h3>
+<p>aⁿ гэдэг нь a тоог n удаа өөрөөр нь үржүүлснийг илэрхийлнэ.</p>
+<div class="math">2⁴ = 2 × 2 × 2 × 2 = 16</div>
+<h3>2. Зэргийн чанарууд</h3>
+<div class="math">aᵐ × aⁿ = aᵐ⁺ⁿ</div>
+<div class="math">aᵐ ÷ aⁿ = aᵐ⁻ⁿ &nbsp; (a ≠ 0)</div>
+<div class="math">(aᵐ)ⁿ = aᵐⁿ</div>
+<div class="math">a⁰ = 1 &nbsp; (a ≠ 0)</div>
+<p>Жишээ: 3² × 3³ = 3⁵ = 243.</p>
+<h3>3. Квадрат ба куб язгуур</h3>
+<p>√a нь квадрат нь a болох сөрөг биш тоо. ∛a нь куб нь a болох тоо.</p>
+<div class="math">√25 = 5, учир нь 5² = 25</div>
+<div class="math">∛27 = 3, учир нь 3³ = 27</div>
+<p class="small">Анхаар: √(a²) = |a|. Жишээ нь √((-4)²) = 4.</p>
+<h3>4. 10-ын бүхэл илтгэгчтэй зэрэг</h3>
+<div class="math">10³ = 1000 &nbsp;&nbsp;&nbsp; 10⁻² = 1/10² = 0.01</div>
+<p>Эерэг илтгэгч нь 10-ыг үржүүлэхийг, сөрөг илтгэгч нь 10-ын зэргээр хуваахыг илэрхийлнэ.</p>
+<div class="card"><b>Богино дасгал</b><ol><li>2³ × 2²-ыг нэг зэрэг болгон бич.</li><li>√49-ийг ол.</li><li>10⁻³-ыг аравтын бутархайгаар бич.</li></ol><p class="small">Хариу: 2⁵ = 32; 7; 0.001.</p></div>
+<div class="footer"><span>I бүлэг · Зэрэг ба язгуур</span><span>3 / 6</span></div>
+</section>
+
+<section class="page">
+<h2>II бүлэг · Процент, харьцаа, пропорц</h2>
+<h3>1. Процент</h3>
+<p>Процент нь зууны нэг хэсгийг илэрхийлнэ.</p>
+<div class="math">1% = 1/100 = 0.01</div>
+<p>a тооны p хувийг олохдоо a-г p/100-аар үржүүлнэ.</p>
+<div class="math">a-ийн p% = a × p/100</div>
+<p>Жишээ: 200-ийн 15% = 200 × 15/100 = 30.</p>
+<h3>2. Процентоор өсгөх, бууруулах</h3>
+<div class="two">
+<div class="card"><b>20%-иар өсгөх</b><div class="math">100 × 1.20 = 120</div><p>Анхны хэмжээг 1.20-оор үржүүлнэ.</p></div>
+<div class="card"><b>20%-иар бууруулах</b><div class="math">100 × 0.80 = 80</div><p>Анхны хэмжээг 0.80-аар үржүүлнэ.</p></div>
+</div>
+<h3>3. Харьцаа ба масштаб</h3>
+<p>Харьцаа нь хоёр хэмжигдэхүүнийг харьцуулна. Масштаб нь зураг дээрх хэмжээг бодит хэмжээтэй харьцуулсан харьцаа юм.</p>
+<div class="math">Масштаб = зураг дээрх хэмжээ : бодит хэмжээ</div>
+<p>Жишээ: 1:100 масштабтай зурагт 1 см нь бодит байдалд 100 см буюу 1 м-тэй тэнцэнэ. Хоёр хэмжээг ижил нэгжээр илэрхийлж харьцуул.</p>
+<h3>4. Шууд ба урвуу пропорционал</h3>
+<ul>
+<li><b>Шууд пропорционал:</b> нэг хэмжигдэхүүн хэд дахин өсөхөд нөгөө нь мөн төдий дахин өснө. y = kx.</li>
+<li><b>Урвуу пропорционал:</b> нэг нь өсөхөд нөгөө нь буурч, үржвэр тогтмол байна. xy = k.</li>
+</ul>
+<div class="math">4 × 6 = 8 × x → x = 3</div>
+<p>Жишээ: ижил ажлыг 4 хүн 6 өдөрт хийдэг бол 8 хүн ижил хурдаар ажиллахад 3 өдөр шаардагдана.</p>
+<div class="note"><b>Алхам:</b> Бодлогын хэмжигдэхүүнүүд шууд уу, урвуу юу гэдгийг эхлээд тогтоо. Дараа нь тэнцэтгэл байгуул.</div>
+<div class="footer"><span>II бүлэг · Процент ба пропорц</span><span>4 / 6</span></div>
+</section>
+
+<section class="page">
+<h2>III бүлэг · Олонлог ба магадлал</h2>
+<h3>1. Олонлог</h3>
+<p>Олонлог гэдэг нь тодорхой шинжээр нэгтгэсэн элементүүдийн цуглуулга. Элементүүдийг { } хаалтанд бичнэ.</p>
+<div class="math">A = {1, 2, 3, 4, 5} &nbsp;&nbsp; B = {3, 4, 5, 6, 7}</div>
+<table><tr><th>Тэмдэг</th><th>Нэр</th><th>Утга</th><th>Жишээ</th></tr>
+<tr><td>A ∪ B</td><td>Нэгдэл</td><td>Хоёр олонлогийн бүх ялгаатай элемент</td><td>{1,2,3,4,5,6,7}</td></tr>
+<tr><td>A ∩ B</td><td>Огтлолцол</td><td>Хоёуланд нь байгаа элемент</td><td>{3,4,5}</td></tr>
+<tr><td>A \ B</td><td>Ялгавар</td><td>A-д байгаа, B-д байхгүй элемент</td><td>{1,2}</td></tr></table>
+<h3>2. Санамсаргүй туршилт ба үзэгдэл</h3>
+<p>Үр дүнг урьдчилан яг таг мэдэх боломжгүй туршилтыг санамсаргүй туршилт гэнэ. Туршилтын тодорхой үр дүн эсвэл үр дүнгийн бүлгийг үзэгдэл гэнэ.</p>
+<p>Нэг шоог орхиход боломжит үр дүн: {1, 2, 3, 4, 5, 6}.</p>
+<ul><li><b>Нийцтэй үзэгдэл:</b> нэгэн зэрэг тохиолдож болно.</li><li><b>Нийцгүй үзэгдэл:</b> нэг туршилтад зэрэг тохиолдох боломжгүй.</li></ul>
+<h3>3. Магадлал</h3>
+<p>Бүх үр дүн адил боломжтой үед:</p>
+<div class="math">P(A) = тааламжтай үр дүнгийн тоо / бүх боломжит үр дүнгийн тоо</div>
+<p>Шоог орхиход 6 гарах магадлал:</p>
+<div class="math">P(6) = 1/6</div>
+<p>Тэгш тоо (2, 4, 6) гарах магадлал:</p>
+<div class="math">P(тэгш) = 3/6 = 1/2</div>
+<div class="note"><b>Магадлалын хязгаар:</b> 0 ≤ P(A) ≤ 1. 0 бол боломжгүй, 1 бол гарцаагүй үзэгдэл.</div>
+<div class="footer"><span>III бүлэг · Олонлог ба магадлал</span><span>5 / 6</span></div>
+</section>
+
+<section class="page">
+<h2>IV бүлэг · Илэрхийлэл, тэгшитгэл, тэнцэтгэл биш</h2>
+<h3>1. Нэг ба олон гишүүнт</h3>
+<p>Нэг гишүүнт нь тоо, хувьсагчдын үржвэр; олон гишүүнт нь нэг буюу хэд хэдэн гишүүний нийлбэр, ялгавар юм.</p>
+<div class="math">3x + 5x = 8x &nbsp;&nbsp; ; &nbsp;&nbsp; 4a² − 2a² = 2a²</div>
+<p>Зөвхөн ижил хувьсагч, ижил зэрэгтэй төсөөтэй гишүүдийг нэгтгэнэ. 3x ба 2y нь төсөөтэй биш.</p>
+<h3>2. Товч үржүүлэх томьёо</h3>
+<div class="math">a² − b² = (a − b)(a + b)</div>
+<div class="math">(a + b)² = a² + 2ab + b²</div>
+<div class="math">(a − b)² = a² − 2ab + b²</div>
+<p>Жишээ: x² − 25 = (x − 5)(x + 5); (x + 3)² = x² + 6x + 9.</p>
+<h3>3. Үржигдэхүүн болгон задлах</h3>
+<p>Бүх гишүүнд нийтлэг байгаа үржигдэхүүнийг хаалтын гадна гаргана.</p>
+<div class="math">6x + 12 = 6(x + 2)</div>
+<h3>4. Алгебрын бутархай ба тэгшитгэл</h3>
+<p>Хуваарь тэгтэй тэнцүү байж болохгүй. Жишээ нь (x + 2)/(x − 1) илэрхийлэлд x ≠ 1.</p>
+<div class="math">6/x = 2 → 6 = 2x → x = 3</div>
+<p>Тэгшитгэлийн хоёр талд ижил үйлдэл хийж үл мэдэгдэхийг олно. Эцэст нь олсон утгаа анхны тэгшитгэлд орлуулж шалга.</p>
+<h3>5. Хоёр хувьсагчтай систем</h3>
+<div class="math">x + y = 7<br>x − y = 1</div>
+<p>Хоёр тэгшитгэлийг нэмбэл 2x = 8, тэгэхээр x = 4. Эхний тэгшитгэлд орлуулбал y = 3. Шийд: (4, 3).</p>
+<h3>6. Тэнцэтгэл биш</h3>
+<p>&gt; их; &lt; бага; ≥ их буюу тэнцүү; ≤ бага буюу тэнцүү.</p>
+<div class="math">2x + 4 &gt; 10 → 2x &gt; 6 → x &gt; 3</div>
+<div class="note"><b>Маш чухал:</b> Тэнцэтгэл бишийн хоёр талыг сөрөг тоогоор үржүүлэх эсвэл хуваахад тэмдгийг эсрэгээр солино. −2x &gt; 6 → x &lt; −3.</div>
+<h3>Түргэн давтлага</h3>
+<p>Процентын томьёо, зэргийн чанар, магадлалын бутархай, товч үржүүлэх томьёо, тэнцэтгэл бишийн тэмдэг солих дүрмийг цээжээр тайлбарлаж чаддаг эсэхээ шалга.</p>
+<div class="footer"><span>IV бүлэг · Алгебр</span><span>6 / 6</span></div>
+</section>
+</body>
+</html>
